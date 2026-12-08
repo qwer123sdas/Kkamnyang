@@ -13,21 +13,35 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "obsidian/templates/My_Note Template.md",
+                "file": "docs/guide/09-graphify-guide.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "My_Note Template"
+              "title": "09-graphify-guide"
             }
           },
           {
-            "id": "714f943e3a2f1f72",
+            "id": "255260bdca18b6f8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/HANDOFF.md",
+                "file": "docs/task/TASK-043-wiki-governance-hardening.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TASK-043-wiki-governance-hardening"
+            }
+          },
+          {
+            "id": "7f844cf9e8d84561",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "HANDOFF.md",
                 "mode": "source",
                 "source": false
               },
@@ -36,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -56,9 +70,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true,
-                "showSearch": false,
-                "searchQuery": ""
+                "autoReveal": true
               },
               "icon": "lucide-folder-closed",
               "title": "파일 탐색기"
@@ -211,44 +223,44 @@
       "periodic-notes:Open today": false
     }
   },
-  "active": "714f943e3a2f1f72",
+  "active": "7f844cf9e8d84561",
   "lastOpenFiles": [
-    "Clippings/면접관이 알려주는 자소서에 쓸 경험을 선택하는 기준.md",
-    "Clippings/포트폴리오 만들 때 기억하세요! 작성원칙과 가이드라인 나갑니다.md",
-    "docs/HANDOFF.md",
-    "HANDOFF.md",
-    "Clippings",
-    "AGENTS.md",
-    "To-Do/2026-07/2026-07-05.md",
     "To-Do/2026-07/2026-07-04.md",
-    "todo.md",
-    "LLM-Wiki.md",
-    "docs/guide/10-llm-wiki-operations.md",
-    "docs/guide/08-llm-wiki-guide.md",
-    "obsidian/templates/My_Note Template.md",
-    "My_Note/principles/요약 프롬프트.md",
+    "docs/task/TASK-043-wiki-governance-hardening.md",
+    "docs/decisions/2026/2026-07.md",
+    "To-Do/2026-07/2026-07-07.md",
+    "2026-07-26.md",
+    "docs/task/TASK-042-relocate-my-note-record.md",
+    "PROJECT.md",
+    "AGENTS.md",
+    "README.md",
+    "HANDOFF.md",
+    "My_Note/records/2026/07/2026-07-26_RouteLog - LLM Wiki와 프론트엔드 작업 회고.md",
     "My_Note/records/2026/07/2026-07-05_My Notes - AI OS 문서 운영 구조 정리.md",
-    "My_Note/principles/ai-os-doc-rules.md",
+    "docs/source/db-schema.md",
+    "docs/guide/09-graphify-guide.md",
+    "work_guide.md",
+    "docs/graph/README.md",
+    "docs/graph/graphify-output-guide.md",
+    "docs/INDEX.md",
+    "docs/guide/07-codex-prompts.md",
+    "docs/guide/06-error-log.md",
+    "docs/guide/05-decisions.md",
+    "docs/guide/04-db-schema.md",
+    "docs/guide/03-api-spec.md",
+    "docs/guide/01-overview.md",
+    "docs/source/architecture.md",
+    "docs/source/api-spec.md",
+    "record",
+    "kkamyang-app/src/components/common/AsyncStateMessage.tsx",
+    "Clippings",
     "My_Note/principles",
     "My_Note/records",
-    "My_Note/무제.md",
     "My_Note/index",
-    "obsidian/templates/To-Do Template.md",
-    "docs/decisions/2026/2026-07.md",
-    "docs/guide/05-decisions.md",
     "My_Note/records/2026/07",
     "My_Note/records/2026",
     "My_Note",
-    "docs/guide/02-architecture.md",
-    "docs/source/requirements.md",
-    "docs/INDEX.md",
-    "docs/decision/DEC-001-frontend-layering.md",
-    "docs/source/frontend-backend-contract.md",
-    "docs/source/architecture.md",
-    "docs/feature/profile.md",
     "docs/decisions/2026",
-    "docs/decisions",
-    "docs/issue",
     "무제.canvas"
   ]
 }

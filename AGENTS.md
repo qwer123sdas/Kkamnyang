@@ -214,6 +214,24 @@ Route Cluster 사용
 
 ---
 
+## Work Start Rules
+
+작업 시작 시 반드시 다음 순서로 문서를 확인한다.
+
+1. `AGENTS.md`
+2. `HANDOFF.md`
+3. `docs/INDEX.md`
+4. `docs/FRONTEND-BOARD.md`
+5. 관련 `docs/task/TASK-*.md`
+
+`HANDOFF.md`는 현재 이어받을 작업을 판단하는 1차 기준이다.
+
+`docs/HANDOFF.md`는 상세 이력 문서이며, 루트 `HANDOFF.md`보다 먼저 다음 작업 판단 기준으로 삼지 않는다.
+
+프론트엔드 작업 순서는 `docs/FRONTEND-BOARD.md`와 TASK 문서에서 확인하되, 현재 무엇을 먼저 해야 하는지는 항상 루트 `HANDOFF.md`의 “바로 다음 작업”을 우선한다.
+
+---
+
 ## Command Rules
 
 프로젝트 생성 명령, 패키지 설치 명령, 실행 명령은 반드시 해당 Task 문서에 기록한다.

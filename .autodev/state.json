@@ -1,0 +1,18 @@
+{
+  "sessionId": "routelog-init-20261208",
+  "phase": "INITIALIZATION",
+  "initializationStatus": "COMPLETE",
+  "step3Status": "BLOCKED",
+  "activeTaskId": null,
+  "candidateTaskIds": [
+    "TASK-030",
+    "TASK-027"
+  ],
+  "executionAuthorization": "UNCONFIRMED",
+  "blockers": [
+    "ROOT_HANDOFF_HAS_NO_SELECTED_DEVELOPMENT_TASK",
+    "STEP_3_EXECUTION_AUTHORIZATION_UNCONFIRMED"
+  ],
+  "retryLimitPerError": 3,
+  "retriesByError": {}
+}
